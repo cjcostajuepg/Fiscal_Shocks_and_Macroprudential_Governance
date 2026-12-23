@@ -1,0 +1,818 @@
+iso3,year,A_decisor,B_comite,omega_mp,conf,source
+ARG,2005,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2006,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2007,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2008,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2009,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2010,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2011,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2012,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2013,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2014,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2015,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2016,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2017,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2018,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2019,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2020,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2021,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2022,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+ARG,2023,0.0,0.0,0.0,medium,BCRA decides; no formal committee. 2012 reform of the BCRA charter (de facto influence) not coded.
+AUS,2005,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2006,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2007,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2008,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2009,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2010,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2011,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2012,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2013,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2014,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2015,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2016,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2017,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2018,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2019,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2020,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2021,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2022,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUS,2023,0.0,0.5,0.25,high,"APRA (independent) decides; Council of Financial Regulators chaired by the RBA governor, Treasury a member since 2003, no decision power (RBA; cfr.gov.au)."
+AUT,2005,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2006,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2007,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2008,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2009,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2010,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2011,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2012,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2013,0.0,0.0,0.0,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2014,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2015,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2016,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2017,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2018,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2019,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2020,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2021,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2022,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+AUT,2023,0.0,1.0,0.5,high,"Financial Market Stability Board (FMSG) since 2014, chaired by the Ministry of Finance (ECB OP 400, tab. 3.5); FMA decides."
+BEL,2005,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2006,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2007,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2008,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2009,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2010,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2011,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2012,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2013,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2014,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2015,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2016,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2017,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2018,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2019,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2020,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2021,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2022,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BEL,2023,0.0,0.0,0.0,high,NBB/CBFA; NBB is the single authority (ECB OP 400).
+BRA,2005,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2006,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2007,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2008,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2009,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2010,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2011,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2012,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2013,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2014,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2015,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2016,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2017,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2018,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2019,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2020,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2021,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2022,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+BRA,2023,0.5,1.0,0.75,high,"National Monetary Council (CMN) chaired by the Finance Minister, with the Planning Minister and the BCB governor (Law 9,069/1995); BCB implements measures."
+CAN,2005,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2006,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2007,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2008,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2009,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2010,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2011,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2012,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2013,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2014,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2015,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2016,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2017,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2018,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2019,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2020,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2021,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2022,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CAN,2023,1.0,1.0,1.0,high,Minister of Finance sets mortgage-insurance rules (IMF 2020; Canada Gazette); Senior Advisory Committee chaired by the Deputy Minister of Finance.
+CHE,2005,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2006,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2007,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2008,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2009,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2010,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2011,0.0,0.0,0.0,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2012,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2013,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2014,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2015,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2016,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2017,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2018,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2019,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2020,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2021,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2022,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHE,2023,1.0,0.0,0.5,high,Federal Council activates the CCyB on a proposal by the SNB since 2012 (admin.ch).
+CHL,2005,0.5,0.0,0.25,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2006,0.5,0.0,0.25,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2007,0.5,0.0,0.25,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2008,0.5,0.0,0.25,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2009,0.5,0.0,0.25,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2010,0.5,0.0,0.25,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2011,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2012,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2013,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2014,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2015,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2016,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2017,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2018,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2019,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2020,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2021,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2022,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHL,2023,0.5,1.0,0.75,high,"Financial Stability Council (CEF) created in 2011, chaired by the Finance Minister (DS 953/2011; Law 20,789); SBIF/CMF heads appointed by the President."
+CHN,2005,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2006,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2007,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2008,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2009,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2010,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2011,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2012,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2013,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2014,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2015,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2016,1.0,0.0,0.5,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2017,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2018,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2019,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2020,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2021,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2022,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+CHN,2023,1.0,1.0,1.0,high,"PBoC and CBRC under the State Council; Financial Stability and Development Committee created Jul-2017, chaired by a vice-premier (Ma Kai, then Liu He); dissolved in 2023."
+COL,2005,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2006,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2007,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2008,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2009,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2010,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2011,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2012,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2013,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2014,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2015,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2016,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2017,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2018,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2019,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2020,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2021,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2022,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+COL,2023,1.0,1.0,1.0,high,"Financial System Coordination Committee (CCSSF) chaired by the Finance Minister (Decree 2555/2010, art. 11.1.1.1.1); the Ministry regulates by decree (URF)."
+CZE,2005,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2006,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2007,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2008,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2009,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2010,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2011,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2012,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2013,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2014,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2015,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2016,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2017,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2018,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2019,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2020,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2021,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2022,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+CZE,2023,0.0,0.0,0.0,high,CNB is the single authority (ECB OP 400).
+DEU,2005,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2006,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2007,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2008,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2009,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2010,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2011,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2012,0.5,0.0,0.25,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2013,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2014,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2015,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2016,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2017,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2018,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2019,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2020,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2021,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2022,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DEU,2023,0.5,1.0,0.75,high,Financial Stability Committee (AFS) since 2013 chaired by the Ministry of Finance (ECB OP 400); BaFin under legal supervision of the Ministry of Finance.
+DNK,2005,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2006,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2007,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2008,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2009,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2010,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2011,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2012,0.5,0.0,0.25,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2013,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2014,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2015,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2016,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2017,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2018,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2019,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2020,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2021,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2022,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+DNK,2023,1.0,0.0,0.5,high,"Government sets the CCyB (ECB OP 400, tab. 3.4); Systemic Risk Council (2013) chaired by the central bank, ministries without vote."
+ESP,2005,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2006,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2007,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2008,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2009,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2010,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2011,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2012,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2013,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2014,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2015,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2016,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2017,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2018,0.0,0.0,0.0,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2019,0.0,1.0,0.5,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2020,0.0,1.0,0.5,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2021,0.0,1.0,0.5,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2022,0.0,1.0,0.5,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+ESP,2023,0.0,1.0,0.5,high,AMCESFI (2019) chaired by the Ministry of Economy (ECB OP 400); Banco de Espana decides.
+FIN,2005,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2006,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2007,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2008,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2009,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2010,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2011,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2012,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2013,0.0,0.0,0.0,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2014,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2015,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2016,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2017,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2018,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2019,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2020,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2021,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2022,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FIN,2023,0.5,0.0,0.25,high,FIN-FSA board decides since 2014 (Credit Institutions Act); the Ministry of Finance appoints one of five board members (IMF CR 17/5; FIN-FSA). No committee.
+FRA,2005,0.0,0.0,0.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2006,0.0,0.0,0.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2007,0.0,0.0,0.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2008,0.0,0.0,0.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2009,0.0,0.0,0.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2010,0.0,1.0,0.5,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2011,0.0,1.0,0.5,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2012,0.0,1.0,0.5,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2013,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2014,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2015,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2016,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2017,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2018,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2019,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2020,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2021,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2022,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+FRA,2023,1.0,1.0,1.0,high,CRFS (2010) and HCSF (2013) chaired by the Minister (ECB OP 400); HCSF decides the CCyB and borrower-based measures.
+GBR,2005,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2006,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2007,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2008,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2009,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2010,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2011,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2012,0.5,1.0,0.75,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2013,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2014,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2015,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2016,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2017,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2018,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2019,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2020,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2021,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2022,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GBR,2023,0.0,0.0,0.0,high,"Tripartite Standing Committee on Financial Stability chaired by HM Treasury, MoU of 1997/2006 (BoE); BoE Financial Policy Committee since 2013, Treasury non-voting."
+GRC,2005,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2006,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2007,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2008,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2009,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2010,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2011,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2012,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2013,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2014,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2015,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2016,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2017,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2018,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2019,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2020,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2021,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2022,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+GRC,2023,0.0,0.0,0.0,high,"Bank of Greece is the single authority, no committee (ECB OP 400). The 2008 Supervisory Council chaired by the Minister dealt with liquidity support, not macroprudential policy."
+HKG,2005,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2006,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2007,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2008,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2009,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2010,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2011,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2012,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2013,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2014,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2015,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2016,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2017,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2018,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2019,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2020,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2021,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2022,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HKG,2023,0.5,1.0,0.75,high,Monetary Authority appointed by the Financial Secretary; the FS is responsible for financial stability and chairs the Banking Advisory Committee (HKMA; Exchange Fund Ordinance); HKMA sets LTV limits.
+HUN,2005,0.5,0.0,0.25,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2006,0.5,0.0,0.25,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2007,0.5,0.0,0.25,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2008,0.5,0.0,0.25,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2009,0.5,0.0,0.25,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2010,1.0,0.5,0.75,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2011,1.0,0.5,0.75,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2012,1.0,0.5,0.75,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2013,1.0,0.5,0.75,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2014,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2015,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2016,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2017,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2018,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2019,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2020,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2021,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2022,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+HUN,2023,0.0,0.0,0.0,high,"LTV set by Government Decree 361/2009; tripartite Financial Stability Board (MNB, Ministry of Finance, PSZAF) from Jan-2010, chair not specified (MNB); MNB macroprudential authority since Oct-2013 (Act CXXXIX/2013)."
+IDN,2005,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2006,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2007,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2008,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2009,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2010,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2011,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2012,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2013,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2014,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2015,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2016,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2017,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2018,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2019,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2020,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2021,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2022,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IDN,2023,0.0,1.0,0.5,high,"BI decides LTV; Financial System Stability Forum (FKSSK) created Dec-2005 by joint decree of MoF, BI and LPS; KSSK (2013, Law 9/2016) chaired by the Minister of Finance (BIS Papers 94; OJK)."
+IND,2005,0.0,0.5,0.25,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2006,0.0,0.5,0.25,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2007,0.0,0.5,0.25,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2008,0.0,0.5,0.25,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2009,0.0,0.5,0.25,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2010,0.0,0.5,0.25,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2011,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2012,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2013,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2014,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2015,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2016,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2017,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2018,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2019,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2020,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2021,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2022,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IND,2023,0.0,1.0,0.5,high,"RBI decides; FSDC (Dec-2010) chaired by the Finance Minister; before, HLCCFM chaired by the RBI governor with the Finance Secretary as member (RBI; Lok Sabha)."
+IRL,2005,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2006,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2007,0.0,0.5,0.25,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2008,0.0,0.5,0.25,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2009,0.0,0.5,0.25,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2010,0.0,0.5,0.25,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2011,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2012,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2013,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2014,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2015,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2016,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2017,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2018,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2019,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2020,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2021,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2022,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+IRL,2023,0.0,0.0,0.0,high,"Domestic Standing Group created Jul-2007 by MoU between the Central Bank, the Regulator and the Department of Finance (Oireachtas Banking Inquiry); Finance had no legal role over the Regulator; CBI single authority after the 2010 reform."
+ISR,2005,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2006,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2007,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2008,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2009,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2010,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2011,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2012,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2013,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2014,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2015,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2016,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2017,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2018,0.0,0.0,0.0,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2019,0.0,0.5,0.25,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2020,0.0,0.5,0.25,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2021,0.0,0.5,0.25,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2022,0.0,0.5,0.25,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ISR,2023,0.0,0.5,0.25,high,"Supervisor of Banks (BoI) sets LTV (2012); Financial Stability Committee created by law in Nov-2018, chaired by the BoI governor, with the Ministry of Finance Director General as deputy (BoI)."
+ITA,2005,0.0,0.0,0.0,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2006,0.0,0.0,0.0,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2007,0.0,0.0,0.0,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2008,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2009,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2010,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2011,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2012,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2013,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2014,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2015,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2016,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2017,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2018,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2019,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2020,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2021,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2022,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+ITA,2023,0.0,1.0,0.5,high,"Committee for the safeguard of financial stability, protocol of 7-Mar-2008, chaired by the Minister of Economy; the BdI-chaired macroprudential committee was only created by D.lgs. 207/2023."
+JPN,2005,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2006,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2007,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2008,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2009,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2010,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2011,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2012,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2013,1.0,0.0,0.5,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2014,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2015,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2016,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2017,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2018,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2019,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2020,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2021,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2022,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+JPN,2023,1.0,0.5,0.75,high,"FSA (a government body) sets the CCyB; FSA-BoJ Council for Cooperation on Financial Stability since Jun-2014, not chaired by the Ministry of Finance (FSB peer review 2016; BoJ)."
+KOR,2005,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2006,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2007,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2008,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2009,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2010,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2011,1.0,0.0,0.5,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2012,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2013,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2014,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2015,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2016,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2017,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2018,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2019,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2020,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2021,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2022,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+KOR,2023,1.0,1.0,1.0,medium,Financial Services Commission (government) sets LTV/DTI; macro-financial meeting chaired by the Vice Minister of Finance (start date to be verified).
+LUX,2005,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2006,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2007,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2008,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2009,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2010,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2011,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2012,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2013,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2014,0.5,0.0,0.25,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2015,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2016,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2017,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2018,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2019,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2020,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2021,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2022,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+LUX,2023,0.5,1.0,0.75,high,"Systemic Risk Committee (CdRS, 2015) chaired by the Ministry of Finance, unanimity rule (ECB OP 400); CSSF decides."
+MEX,2005,0.5,0.0,0.25,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2006,0.5,0.0,0.25,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2007,0.5,0.0,0.25,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2008,0.5,0.0,0.25,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2009,0.5,0.0,0.25,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2010,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2011,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2012,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2013,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2014,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2015,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2016,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2017,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2018,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2019,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2020,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2021,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2022,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MEX,2023,0.5,1.0,0.75,high,"Financial System Stability Council (CESF) installed Aug-2010, chaired by the Secretary of Finance (Banxico); CNBV is a body of the SHCP."
+MYS,2005,0.0,0.0,0.0,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2006,0.0,0.0,0.0,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2007,0.0,0.0,0.0,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2008,0.0,0.0,0.0,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2009,0.0,0.0,0.0,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2010,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2011,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2012,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2013,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2014,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2015,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2016,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2017,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2018,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2019,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2020,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2021,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2022,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+MYS,2023,0.0,0.5,0.25,high,"BNM decides; Financial Stability Executive Committee (2010, Central Bank Act 2009) chaired by the governor, with the Treasury Secretary-General as member (BNM)."
+NLD,2005,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2006,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2007,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2008,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2009,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2010,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2011,0.0,0.0,0.0,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2012,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2013,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2014,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2015,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2016,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2017,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2018,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2019,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2020,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2021,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2022,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NLD,2023,0.0,0.5,0.25,high,"Financial Stability Committee (2012) chaired by DNB (ECB OP 400), Ministry of Finance a member."
+NOR,2005,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2006,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2007,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2008,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2009,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2010,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2011,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2012,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2013,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2014,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2015,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2016,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2017,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2018,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2019,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2020,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2021,1.0,0.0,0.5,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2022,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NOR,2023,0.5,0.0,0.25,high,Ministry of Finance set the CCyB 2013-2021; delegated to Norges Bank in Sep-2021; the Ministry keeps the systemic risk buffer and mortgage regulations.
+NZL,2005,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2006,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2007,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2008,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2009,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2010,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2011,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2012,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2013,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2014,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2015,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2016,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2017,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2018,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2019,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2020,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2021,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2022,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+NZL,2023,0.0,0.0,0.0,high,"RBNZ decides; May-2013 MoU requires prior consultation with the Minister, but the final decision is the RBNZ's (RBNZ; NZ Treasury). No committee: B = 0 under the rule."
+POL,2005,0.5,0.0,0.25,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2006,0.5,0.0,0.25,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2007,0.5,0.0,0.25,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2008,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2009,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2010,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2011,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2012,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2013,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2014,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2015,0.5,1.0,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2016,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2017,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2018,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2019,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2020,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2021,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2022,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+POL,2023,1.0,0.5,0.75,high,"Financial Stability Committee (KSF, 2008) chaired by the Ministry of Finance; since Nov-2015 the macroprudential KSF is chaired by the NBP, Finance a member (NBP; ECB CON/2008/39). The Ministry sets buffers by regulation."
+PRT,2005,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2006,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2007,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2008,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2009,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2010,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2011,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2012,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2013,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2014,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2015,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2016,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2017,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2018,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2019,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2020,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2021,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2022,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+PRT,2023,0.0,0.0,0.0,high,Banco de Portugal is the single authority (ECB OP 400).
+RUS,2005,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2006,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2007,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2008,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2009,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2010,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2011,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2012,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2013,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2014,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2015,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2016,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2017,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2018,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2019,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2020,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2021,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2022,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+RUS,2023,0.0,0.0,0.0,medium,CBR decides; mega-regulator since 2013.
+SAU,2005,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2006,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2007,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2008,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2009,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2010,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2011,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2012,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2013,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2014,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2015,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2016,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2017,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2018,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2019,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2020,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2021,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2022,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SAU,2023,0.5,0.0,0.25,medium,SAMA under government control; no committee.
+SGP,2005,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2006,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2007,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2008,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2009,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2010,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2011,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2012,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2013,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2014,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2015,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2016,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2017,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2018,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2019,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2020,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2021,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2022,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SGP,2023,1.0,0.0,0.5,high,"MAS board chaired by a cabinet minister; property cooling measures announced jointly by MoF, MND and MAS (MAS; IMF 2019)."
+SWE,2005,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2006,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2007,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2008,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2009,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2010,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2011,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2012,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2013,0.5,0.0,0.25,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2014,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2015,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2016,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2017,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2018,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2019,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2020,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2021,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2022,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+SWE,2023,0.5,1.0,0.75,high,"Financial Stability Council created Dec-2013 (first meeting Feb-2014), chaired by the Minister for Financial Markets, no decision power; FI (a government agency) is the macroprudential authority (IMF CR 17/311; government.se)."
+THA,2005,0.0,0.0,0.0,medium,BoT decides.
+THA,2006,0.0,0.0,0.0,medium,BoT decides.
+THA,2007,0.0,0.0,0.0,medium,BoT decides.
+THA,2008,0.0,0.0,0.0,medium,BoT decides.
+THA,2009,0.0,0.0,0.0,medium,BoT decides.
+THA,2010,0.0,0.0,0.0,medium,BoT decides.
+THA,2011,0.0,0.0,0.0,medium,BoT decides.
+THA,2012,0.0,0.0,0.0,medium,BoT decides.
+THA,2013,0.0,0.0,0.0,medium,BoT decides.
+THA,2014,0.0,0.0,0.0,medium,BoT decides.
+THA,2015,0.0,0.0,0.0,medium,BoT decides.
+THA,2016,0.0,0.0,0.0,medium,BoT decides.
+THA,2017,0.0,0.0,0.0,medium,BoT decides.
+THA,2018,0.0,0.0,0.0,medium,BoT decides.
+THA,2019,0.0,0.0,0.0,medium,BoT decides.
+THA,2020,0.0,0.0,0.0,medium,BoT decides.
+THA,2021,0.0,0.0,0.0,medium,BoT decides.
+THA,2022,0.0,0.0,0.0,medium,BoT decides.
+THA,2023,0.0,0.0,0.0,medium,BoT decides.
+TUR,2005,0.5,0.0,0.25,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2006,0.5,0.0,0.25,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2007,0.5,0.0,0.25,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2008,0.5,0.0,0.25,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2009,0.5,0.0,0.25,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2010,0.5,0.0,0.25,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2011,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2012,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2013,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2014,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2015,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2016,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2017,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2018,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2019,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2020,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2021,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2022,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+TUR,2023,0.5,1.0,0.75,high,Financial Stability Committee (Jul-2011) chaired by the deputy prime minister/minister (IMF 2017; TEPAV); BDDK board appointed by the Council of Ministers.
+USA,2005,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2006,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2007,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2008,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2009,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2010,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2011,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2012,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2013,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2014,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2015,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2016,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2017,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2018,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2019,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2020,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2021,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2022,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+USA,2023,0.5,1.0,0.75,high,"President's Working Group on Financial Markets (EO 12631, 1988) chaired by the Treasury Secretary; FSOC since 2010, also chaired by the Treasury; OCC is part of the Treasury."
+ZAF,2005,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2006,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2007,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2008,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2009,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2010,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2011,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2012,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2013,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2014,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2015,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2016,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2017,0.0,0.0,0.0,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2018,0.0,0.5,0.25,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2019,0.0,0.5,0.25,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2020,0.0,0.5,0.25,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2021,0.0,0.5,0.25,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2022,0.0,0.5,0.25,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
+ZAF,2023,0.0,0.5,0.25,high,"SARB decides; Financial Stability Oversight Committee (FSR Act 2017) chaired by the SARB governor, with the Treasury Director-General as member (FSR Act s.22-24; IMF 2022)."
