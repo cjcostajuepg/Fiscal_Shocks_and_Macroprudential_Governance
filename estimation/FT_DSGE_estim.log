@@ -1,0 +1,443 @@
+Starting Dynare (version 6.3).
+Calling Dynare with arguments: noclearall
+Starting preprocessing of the model file ... 
+Found 54 equation(s). 
+Evaluating expressions... 
+Computing static model derivatives (order 1). 
+Normalizing the static model... 
+Finding the optimal block decomposition of the static model... 
+16 block(s) found: 
+  15 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 33 equation(s) 
+                                 and 33 feedback variable(s). 
+Computing dynamic model derivatives (order 2). 
+Normalizing the dynamic model... 
+Finding the optimal block decomposition of the dynamic model... 
+8 block(s) found: 
+  7 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 35 equation(s) 
+                                 and 34 feedback variable(s). 
+Preprocessing completed. 
+Preprocessing time: 0h00m02s.
+
+STEADY-STATE RESULTS:
+
+c_P     		 0.789167
+c_I     		 0.275635
+l_P     		 0.333333
+l_I     		 0.333333
+h_P     		 0.5
+h_I     		 0.5
+lam_P   		 1.26716
+lam_I   		 3.62798
+mu_I    		 0.0368891
+d       		 9.77016
+b_I     		 4.31614
+q_h     		 11.683
+I       		 0.438879
+K       		 17.5552
+q_k     		 1
+r_k     		 0.0307327
+Y       		 1.96188
+L       		 0.666667
+w       		 1.64307
+mc      		 0.833333
+pi      		 1
+Kb      		 0.431614
+B       		 5.88564
+R       		 1.00966
+R_d     		 1.00573
+R_wb    		 1.00966
+R_I     		 1.01506
+upsilon 		 0.1
+LTV     		 0.75
+j_b     		 0.0658221
+G       		 0.392376
+tau_l   		 0.25
+T       		 0.175381
+by      		 3
+cy      		 2.2
+A       		 1
+z_i     		 1
+S_h     		 1
+S_P     		 1
+S_mk    		 1
+sm      		 0
+sG      		 0
+stau    		 0
+sT      		 0
+sLTV    		 0
+sups    		 0
+dy_obs  		 0
+dc_obs  		 0
+pi_obs  		 0
+r_obs   		 0
+cyg_obs 		 0
+qhg_obs 		 0
+dby_obs 		 0
+dG_obs  		 0
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+         3.1e-17         -3.1e-17                0
+       7.739e-16        7.739e-16                0
+       2.262e-15        2.262e-15                0
+       1.371e-09        1.371e-09                0
+       1.371e-09       -1.371e-09                0
+          0.4168           0.4168                0
+             0.5              0.5                0
+             0.5              0.5                0
+          0.7131           0.7033           0.1179
+          0.7131           0.7033          -0.1179
+            0.75             0.75                0
+            0.75             0.75                0
+             0.8              0.8                0
+          0.8213           0.8211          0.01796
+          0.8213           0.8211         -0.01796
+          0.8536           0.8536                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+          0.9001           0.8992          0.04021
+          0.9001           0.8992         -0.04021
+          0.9626           0.9626                0
+          0.9984           0.9984                0
+           1.009            1.009                0
+           1.024            1.023          0.03523
+           1.024            1.023         -0.03523
+           1.159            1.153           0.1144
+           1.159            1.153          -0.1144
+           1.571            1.571                0
+       1.386e+18        1.386e+18                0
+       3.551e+18       -3.551e+18                0
+             Inf              Inf                0
+
+There are 9 eigenvalue(s) larger than 1 in modulus for 9 forward-looking variable(s)
+The rank condition is verified.
+
+
+Initial value of the log posterior (or likelihood): 3069.9456
+
+MODE CHECK
+
+Fval obtained by the optimization routine: -3069.945581
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+          prior mean     mode    s.d.  prior pstdev
+
+rho_R         0.7500   0.8865  0.0120   beta 0.1000 
+phi_pi        1.8000   2.7296  0.2285   gamm 0.2500 
+phi_y         0.1250   0.0197  0.0084   gamm 0.0500 
+a_hab         0.7000   0.8352  0.0350   beta 0.1000 
+kappa_i       5.0000   4.9034  1.8141   gamm 2.0000 
+kappa_p      30.0000 126.3249 17.4489   gamm 10.0000 
+gam_G         0.7000   0.9011  0.0197   beta 0.1000 
+phi_G        -0.2000  -0.3131  0.0432   norm 0.1000 
+gam_tau       0.7000   0.8221  0.0579   beta 0.1000 
+phi_tau       0.1000   0.3645  0.0552   norm 0.1000 
+gam_T         0.7000   0.9616  0.0176   beta 0.1000 
+rho_LTV       0.8000   0.2219  0.0596   beta 0.1000 
+psi_LTV      -1.0000  -3.7981  0.4227   norm 1.0000 
+psi_LTV_B     0.0000   0.1315  0.4234   norm 0.5000 
+rho_ups       0.8000   0.8371  0.1043   beta 0.1000 
+psi_ups       1.0000   0.9954  1.0020   norm 1.0000 
+psi_ups_B     0.0000   0.2396  0.4989   norm 0.5000 
+rho_A         0.8000   0.7911  0.0500   beta 0.1000 
+rho_i         0.5000   0.3625  0.1048   beta 0.2000 
+rho_h         0.8000   0.9852  0.0046   beta 0.1000 
+rho_P         0.5000   0.8533  0.0357   beta 0.2000 
+rho_mk        0.8000   0.9388  0.0123   beta 0.1000 
+
+standard deviation of shocks
+          prior mean     mode    s.d.  prior pstdev
+
+e_A           0.0100   0.0098  0.0013   invg    Inf 
+e_i           0.0100   0.0258  0.0027   invg    Inf 
+e_h           0.0100   0.0514  0.0111   invg    Inf 
+e_P           0.0100   0.0301  0.0060   invg    Inf 
+e_mk          0.0500   0.3716  0.0410   invg    Inf 
+e_m           0.0025   0.0011  0.0001   invg    Inf 
+e_G           0.0100   0.0060  0.0004   invg    Inf 
+e_tau         0.0050   0.0023  0.0009   invg    Inf 
+e_T           0.0050   0.0106  0.0018   invg    Inf 
+e_LTV         0.0100   0.0031  0.0007   invg    Inf 
+e_ups         0.0100   0.0046  0.0019   invg    Inf 
+
+standard deviation of measurement errors
+          prior mean     mode    s.d.  prior pstdev
+
+dby_obs       0.0030   0.0056  0.0005   invg    Inf 
+cyg_obs       0.0100   0.0029  0.0006   invg    Inf 
+qhg_obs       0.0100   0.0026  0.0005   invg    Inf 
+
+
+Log data density [Laplace approximation] is 2952.507289.
+
+Estimation::mcmc: Multiple chains mode.
+Estimation::mcmc: Searching for initial values...
+Estimation::mcmc: Initial values found!
+
+Estimation::mcmc: Write details about the MCMC... Ok!
+Estimation::mcmc: Details about the MCMC are available in FT_DSGE_estim/metropolis\FT_DSGE_estim_mh_history_0.mat
+
+
+Estimation::mcmc: Number of mh files: 1 per block.
+Estimation::mcmc: Total number of generated files: 2.
+Estimation::mcmc: Total number of iterations: 250000.
+Estimation::mcmc: Current acceptance ratio per chain:
+                                                       Chain  1: 41.4964%
+                                                       Chain  2: 41.45%
+Estimation::mcmc: Total number of MH draws per chain: 250000.
+Estimation::mcmc: Total number of generated MH files: 1.
+Estimation::mcmc: I'll use mh-files 1 to 1.
+Estimation::mcmc: In MH-file number 1 I'll start at line 75001.
+Estimation::mcmc: Finally I keep 175000 draws per chain.
+
+
+
+MCMC Inefficiency factors per block
+Parameter             Block 1     Block 2
+SE_e_A                184.893     173.598
+SE_e_i                334.980     253.572
+SE_e_h                163.093     163.825
+SE_e_P                345.333     324.860
+SE_e_mk               179.903     197.815
+SE_e_m                197.293     185.907
+SE_e_G                181.349     173.366
+SE_e_tau              594.468     553.526
+SE_e_T                214.383     218.573
+SE_e_LTV              200.943     176.355
+SE_e_ups              590.513     657.117
+SE_EOBS_dby_obs       172.679     164.758
+SE_EOBS_cyg_obs       173.696     199.011
+SE_EOBS_qhg_obs       174.216     175.968
+rho_R                 164.606     164.283
+phi_pi                159.710     149.500
+phi_y                 210.476     209.853
+a_hab                 244.106     214.198
+kappa_i               269.500     296.369
+kappa_p                83.758      93.124
+gam_G                 176.193     170.418
+phi_G                 170.371     199.517
+gam_tau               282.556     340.216
+phi_tau               171.074     178.706
+gam_T                 296.244     361.027
+rho_LTV               138.478     153.351
+psi_LTV               172.157     148.161
+psi_LTV_B             170.242     159.770
+rho_ups               148.600     154.299
+psi_ups               134.806     134.638
+psi_ups_B             162.875     162.024
+rho_A                 185.881     149.094
+rho_i                 225.375     189.868
+rho_h                 152.021     143.895
+rho_P                 276.252     267.172
+rho_mk                164.357     182.155
+
+
+
+Convergence diagnostics results for chain 1.
+
+Geweke (1992) Convergence Tests, based on means of draws 75000 to 110000 vs 162500 to 250000 for chain 1.
+p-values are for Chi2-test for equality of means.
+Parameter               Post. Mean        Post. Std   p-val No Taper   p-val 4% Taper   p-val 8% Taper  p-val 15% Taper
+SE_e_A                       0.010            0.001            0.034            0.870            0.848            0.825
+SE_e_i                       0.027            0.004            0.000            0.255            0.292            0.273
+SE_e_h                       0.053            0.011            0.277            0.929            0.916            0.915
+SE_e_P                       0.034            0.008            0.000            0.311            0.363            0.410
+SE_e_mk                      0.389            0.044            0.000            0.685            0.682            0.663
+SE_e_m                       0.001            0.000            0.000            0.313            0.311            0.288
+SE_e_G                       0.006            0.000            0.000            0.056            0.070            0.043
+SE_e_tau                     0.004            0.003            0.001            0.918            0.927            0.926
+SE_e_T                       0.011            0.002            0.349            0.944            0.936            0.927
+SE_e_LTV                     0.003            0.001            0.000            0.017            0.009            0.006
+SE_e_ups                     0.008            0.006            0.000            0.580            0.580            0.528
+SE_EOBS_dby_obs              0.006            0.001            0.231            0.928            0.925            0.922
+SE_EOBS_cyg_obs              0.003            0.001            0.000            0.067            0.074            0.085
+SE_EOBS_qhg_obs              0.003            0.001            0.001            0.789            0.771            0.730
+rho_R                        0.886            0.012            0.035            0.868            0.861            0.849
+phi_pi                       2.781            0.233            0.000            0.231            0.249            0.190
+phi_y                        0.025            0.010            0.000            0.076            0.094            0.120
+a_hab                        0.846            0.033            0.000            0.174            0.210            0.230
+kappa_i                      5.089            1.951            0.000            0.783            0.781            0.752
+kappa_p                    122.346           12.332            0.000            0.100            0.128            0.134
+gam_G                        0.902            0.021            0.000            0.240            0.218            0.205
+phi_G                       -0.320            0.046            0.000            0.031            0.031            0.016
+gam_tau                      0.796            0.070            0.000            0.647            0.648            0.644
+phi_tau                      0.350            0.058            0.000            0.538            0.574            0.532
+gam_T                        0.948            0.023            0.000            0.042            0.024            0.008
+rho_LTV                      0.237            0.057            0.000            0.414            0.384            0.356
+psi_LTV                     -3.961            0.438            0.000            0.747            0.741            0.758
+psi_LTV_B                    0.030            0.435            0.007            0.850            0.856            0.874
+rho_ups                      0.793            0.099            0.155            0.895            0.900            0.899
+psi_ups                      1.002            1.018            0.000            0.312            0.332            0.343
+psi_ups_B                    0.211            0.502            0.000            0.415            0.398            0.345
+rho_A                        0.794            0.051            0.000            0.586            0.581            0.555
+rho_i                        0.395            0.109            0.000            0.401            0.425            0.359
+rho_h                        0.985            0.004            0.130            0.900            0.886            0.886
+rho_P                        0.836            0.041            0.000            0.089            0.099            0.088
+rho_mk                       0.937            0.012            0.031            0.870            0.871            0.868
+
+
+
+
+Convergence diagnostics results for chain 2.
+
+Geweke (1992) Convergence Tests, based on means of draws 75000 to 110000 vs 162500 to 250000 for chain 2.
+p-values are for Chi2-test for equality of means.
+Parameter               Post. Mean        Post. Std   p-val No Taper   p-val 4% Taper   p-val 8% Taper  p-val 15% Taper
+SE_e_A                       0.010            0.001            0.000            0.360            0.402            0.432
+SE_e_i                       0.027            0.003            0.000            0.399            0.428            0.441
+SE_e_h                       0.052            0.011            0.220            0.921            0.926            0.922
+SE_e_P                       0.034            0.007            0.000            0.219            0.214            0.190
+SE_e_mk                      0.389            0.045            0.000            0.303            0.302            0.311
+SE_e_m                       0.001            0.000            0.000            0.264            0.237            0.143
+SE_e_G                       0.006            0.000            0.000            0.562            0.592            0.610
+SE_e_tau                     0.005            0.004            0.000            0.509            0.555            0.557
+SE_e_T                       0.011            0.003            0.000            0.331            0.331            0.252
+SE_e_LTV                     0.003            0.001            0.000            0.076            0.095            0.130
+SE_e_ups                     0.009            0.006            0.000            0.488            0.588            0.636
+SE_EOBS_dby_obs              0.006            0.001            0.000            0.533            0.526            0.406
+SE_EOBS_cyg_obs              0.003            0.001            0.000            0.266            0.279            0.257
+SE_EOBS_qhg_obs              0.003            0.001            0.052            0.868            0.862            0.865
+rho_R                        0.886            0.012            0.000            0.140            0.130            0.112
+phi_pi                       2.785            0.231            0.000            0.362            0.293            0.292
+phi_y                        0.026            0.010            0.000            0.678            0.714            0.726
+a_hab                        0.845            0.032            0.798            0.983            0.983            0.983
+kappa_i                      5.223            2.062            0.000            0.347            0.370            0.383
+kappa_p                    122.647           12.366            0.000            0.324            0.320            0.307
+gam_G                        0.902            0.021            0.002            0.825            0.816            0.786
+phi_G                       -0.323            0.048            0.000            0.082            0.074            0.063
+gam_tau                      0.794            0.077            0.000            0.525            0.496            0.483
+phi_tau                      0.342            0.064            0.462            0.952            0.953            0.950
+gam_T                        0.936            0.053            0.000            0.011            0.010            0.002
+rho_LTV                      0.236            0.058            0.000            0.061            0.059            0.066
+psi_LTV                     -3.921            0.433            0.879            0.989            0.988            0.987
+psi_LTV_B                    0.003            0.435            0.000            0.362            0.317            0.308
+rho_ups                      0.792            0.101            0.000            0.237            0.244            0.243
+psi_ups                      1.039            0.985            0.000            0.596            0.583            0.616
+psi_ups_B                    0.219            0.503            0.000            0.644            0.651            0.666
+rho_A                        0.801            0.057            0.000            0.739            0.748            0.771
+rho_i                        0.394            0.105            0.000            0.106            0.139            0.138
+rho_h                        0.986            0.004            0.000            0.385            0.396            0.383
+rho_P                        0.837            0.039            0.000            0.684            0.677            0.664
+rho_mk                       0.936            0.013            0.000            0.033            0.017            0.011
+
+
+Univariate convergence diagnostic, Brooks and Gelman (1998):
+    Parameter 1...  Done! 
+    Parameter 2...  Done! 
+    Parameter 3...  Done! 
+    Parameter 4...  Done! 
+    Parameter 5...  Done! 
+    Parameter 6...  Done! 
+    Parameter 7...  Done! 
+    Parameter 8...  Done! 
+    Parameter 9...  Done! 
+    Parameter 10...  Done! 
+    Parameter 11...  Done! 
+    Parameter 12...  Done! 
+    Parameter 13...  Done! 
+    Parameter 14...  Done! 
+    Parameter 15...  Done! 
+    Parameter 16...  Done! 
+    Parameter 17...  Done! 
+    Parameter 18...  Done! 
+    Parameter 19...  Done! 
+    Parameter 20...  Done! 
+    Parameter 21...  Done! 
+    Parameter 22...  Done! 
+    Parameter 23...  Done! 
+    Parameter 24...  Done! 
+    Parameter 25...  Done! 
+    Parameter 26...  Done! 
+    Parameter 27...  Done! 
+    Parameter 28...  Done! 
+    Parameter 29...  Done! 
+    Parameter 30...  Done! 
+    Parameter 31...  Done! 
+    Parameter 32...  Done! 
+    Parameter 33...  Done! 
+    Parameter 34...  Done! 
+    Parameter 35...  Done! 
+    Parameter 36...  Done! 
+
+marginal density: I'm computing the posterior mean and covariance...  Done!
+marginal density: I'm computing the posterior log marginal density (modified harmonic mean)... Done!
+
+
+ESTIMATION RESULTS
+
+Log data density (Modified Harmonic Mean) is 2953.781174.
+parameters
+            prior mean   post. mean        90% HPD interval    prior       pstdev
+
+rho_R            0.750       0.8861      0.8661      0.9061     beta       0.1000
+phi_pi           1.800       2.7863      2.3886      3.1508     gamm       0.2500
+phi_y            0.125       0.0248      0.0094      0.0397     gamm       0.0500
+a_hab            0.700       0.8456      0.7911      0.8997     beta       0.1000
+kappa_i          5.000       5.1845      2.0261      8.1581     gamm       2.0000
+kappa_p         30.000     122.6596    105.6644    142.1541     gamm      10.0000
+gam_G            0.700       0.9021      0.8682      0.9365     beta       0.1000
+phi_G           -0.200      -0.3206     -0.3987     -0.2439     norm       0.1000
+gam_tau          0.700       0.7912      0.6817      0.9028     beta       0.1000
+phi_tau          0.100       0.3482      0.2492      0.4402     norm       0.1000
+gam_T            0.700       0.9465      0.9098      0.9840     beta       0.1000
+rho_LTV          0.800       0.2356      0.1370      0.3243     beta       0.1000
+psi_LTV         -1.000      -3.9478     -4.6558     -3.2077     norm       1.0000
+psi_LTV_B        0.000       0.0180     -0.7027      0.7403     norm       0.5000
+rho_ups          0.800       0.7916      0.6440      0.9563     beta       0.1000
+psi_ups          1.000       1.0225     -0.6459      2.6692     norm       1.0000
+psi_ups_B        0.000       0.2234     -0.6034      1.0583     norm       0.5000
+rho_A            0.800       0.7953      0.7170      0.8768     beta       0.1000
+rho_i            0.500       0.3947      0.2147      0.5685     beta       0.2000
+rho_h            0.800       0.9855      0.9783      0.9926     beta       0.1000
+rho_P            0.500       0.8362      0.7735      0.8997     beta       0.2000
+rho_mk           0.800       0.9363      0.9160      0.9570     beta       0.1000
+
+standard deviation of shocks
+            prior mean   post. mean        90% HPD interval    prior       pstdev
+
+e_A              0.010       0.0098      0.0077      0.0118     invg          Inf
+e_i              0.010       0.0273      0.0221      0.0324     invg          Inf
+e_h              0.010       0.0525      0.0345      0.0703     invg          Inf
+e_P              0.010       0.0340      0.0227      0.0453     invg          Inf
+e_mk             0.050       0.3887      0.3160      0.4604     invg          Inf
+e_m              0.003       0.0011      0.0010      0.0012     invg          Inf
+e_G              0.010       0.0061      0.0053      0.0068     invg          Inf
+e_tau            0.005       0.0043      0.0012      0.0081     invg          Inf
+e_T              0.005       0.0114      0.0079      0.0147     invg          Inf
+e_LTV            0.010       0.0033      0.0022      0.0045     invg          Inf
+e_ups            0.010       0.0089      0.0023      0.0168     invg          Inf
+
+standard deviation of measurement errors
+            prior mean   post. mean        90% HPD interval    prior       pstdev
+
+dby_obs          0.003       0.0056      0.0048      0.0065     invg          Inf
+cyg_obs          0.010       0.0032      0.0022      0.0042     invg          Inf
+qhg_obs          0.010       0.0028      0.0020      0.0035     invg          Inf
+Estimation::mcmc: Posterior (dsge) IRFs...
+Estimation::mcmc: Posterior IRFs, done!
+Estimation::mcmc: Smoothed variables
+Estimation::mcmc: Smoothed variables, done!
+Estimation::mcmc: Smoothed shocks
+Estimation::mcmc: Smoothed shocks, done!
+Estimation::mcmc: Trend_coefficients
+Estimation::mcmc: Trend_coefficients, done!
+Estimation::mcmc: Smoothed constant
+Estimation::mcmc: Smoothed constant, done!
+Estimation::mcmc: Smoothed trend
+Estimation::mcmc: Smoothed trend, done!
+Estimation::mcmc: Updated Variables
+Estimation::mcmc: Updated Variables, done!
+Estimation::mcmc: Smoothed measurement errors
+Estimation::mcmc: Smoothed measurement errors, done!
+Total computing time : 2h48m17s
