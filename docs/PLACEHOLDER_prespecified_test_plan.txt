@@ -1,0 +1,2 @@
+Place here the authors' pre-specified test plan of 9 December 2026
+("Plano de testes pre-especificado -- paper de governanca"), as cited in Appendix C of the paper.
