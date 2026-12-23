@@ -1,0 +1,1176 @@
+warning: function /usr/lib/dynare/matlab/dynare.m shadows a core library function
+warning: called from
+    run_ps at line 1 column 1
+
+warning: function /usr/lib/dynare/matlab/+identification/display.m shadows a built-in function
+warning: called from
+    run_ps at line 1 column 1
+
+warning: function /usr/lib/dynare/matlab/+identification/display.m shadows a built-in function
+warning: called from
+    run_ps at line 1 column 1
+
+warning: X13 binary is not available.
+If you are under Debian or Ubuntu, you can install it through your package manager, with 'apt install x13as'.
+If you are under Windows or macOS, this probably means that you did not install the dseries toolbox through an official package.
+Starting Dynare (version 6.0).
+Calling Dynare with arguments: -DMODO="estim" -DPSB="1.0" noclearall nolog
+Starting preprocessing of the model file ...
+Found 54 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+16 block(s) found:
+  15 recursive block(s) and 1 simultaneous block(s).
+  the largest simultaneous block has 33 equation(s)
+                                 and 33 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+8 block(s) found:
+  7 recursive block(s) and 1 simultaneous block(s).
+  the largest simultaneous block has 35 equation(s)
+                                 and 34 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+STEADY-STATE RESULTS:
+
+c_P     		 0.789167
+c_I     		 0.275635
+l_P     		 0.333333
+l_I     		 0.333333
+h_P     		 0.5
+h_I     		 0.5
+lam_P   		 1.26716
+lam_I   		 3.62798
+mu_I    		 0.0368891
+d       		 9.77016
+b_I     		 4.31614
+q_h     		 11.683
+I       		 0.438879
+K       		 17.5552
+q_k     		 1
+r_k     		 0.0307327
+Y       		 1.96188
+L       		 0.666667
+w       		 1.64307
+mc      		 0.833333
+pi      		 1
+Kb      		 0.431614
+B       		 5.88564
+R       		 1.00966
+R_d     		 1.00573
+R_wb    		 1.00966
+R_I     		 1.01506
+upsilon 		 0.1
+LTV     		 0.75
+j_b     		 0.0658221
+G       		 0.392376
+tau_l   		 0.25
+T       		 0.175381
+by      		 3
+cy      		 2.2
+A       		 1
+z_i     		 1
+S_h     		 1
+S_P     		 1
+S_mk    		 1
+sm      		 0
+sG      		 0
+stau    		 0
+sT      		 0
+sLTV    		 0
+sups    		 0
+dy_obs  		 0
+dc_obs  		 0
+pi_obs  		 0
+r_obs   		 0
+cyg_obs 		 0
+qhg_obs 		 0
+dby_obs 		 0
+dG_obs  		 0
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+               0                0                0
+       1.392e-17        1.392e-17                0
+       5.964e-16        8.536e-17        5.902e-16
+       5.964e-16        8.536e-17       -5.902e-16
+       5.821e-09        5.821e-09                0
+       5.821e-09       -5.821e-09                0
+          0.4168           0.4168                0
+             0.5              0.5                0
+             0.5              0.5                0
+          0.7131           0.7033           0.1179
+          0.7131           0.7033          -0.1179
+            0.75             0.75                0
+            0.75             0.75                0
+             0.8              0.8                0
+          0.8213           0.8211          0.01796
+          0.8213           0.8211         -0.01796
+          0.8536           0.8536                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+          0.9001           0.8992          0.04021
+          0.9001           0.8992         -0.04021
+          0.9626           0.9626                0
+          0.9984           0.9984                0
+           1.009            1.009                0
+           1.024            1.023          0.03523
+           1.024            1.023         -0.03523
+           1.159            1.153           0.1144
+           1.159            1.153          -0.1144
+           1.571            1.571                0
+       2.937e+18       -2.937e+18                0
+       3.626e+18       -3.626e+18                0
+       7.411e+47       -7.411e+47                0
+
+There are 9 eigenvalue(s) larger than 1 in modulus for 9 forward-looking variable(s)
+The rank condition is verified.
+
+
+warning: gaminv: calculation failed to converge for some values.
+warning: called from
+    gaminv at line 101 column 7
+    prior_bounds at line 57 column 26
+    dynare_estimation_init at line 193 column 16
+    dynare_estimation_1 at line 119 column 93
+    dynare_estimation at line 105 column 5
+    driver at line 1801 column 14
+    dynare at line 318 column 5
+    run_ps at line 2 column 1
+
+warning: gaminv: calculation failed to converge for some values.
+warning: called from
+    gaminv at line 101 column 7
+    prior_bounds at line 57 column 26
+    dynare_estimation_init at line 193 column 16
+    dynare_estimation_1 at line 119 column 93
+    dynare_estimation at line 105 column 5
+    driver at line 1801 column 14
+    dynare at line 318 column 5
+    run_ps at line 2 column 1
+
+Initial value of the log posterior (or likelihood): 3068.6713
+Gradient norm  11.705
+Minimum Hessian eigenvalue 0.00033762
+Maximum Hessian eigenvalue 190135592.8448
+ 
+Iteration 1
+Predicted improvement:       13.912957630
+lambda =          1; f =        -2701.3235245
+lambda =    0.33333; f =        -3056.7421824
+lambda =    0.11111; f =        -3068.2819386
+lambda =   0.037037; f =        -3044.7895410
+lambda =   0.012346; f =        -3059.9204976
+lambda =  0.0041152; f =        -3063.9596425
+lambda =  0.0013717; f =        -3066.5218929
+lambda = 0.00045725; f =        -3068.0178790
+lambda = 0.00015242; f =        -3068.5470527
+lambda = 5.0805e-05; f =        -3068.6546607
+lambda = 1.6935e-05; f =        -3068.6696065
+lambda =  5.645e-06; f =        -3068.6712332
+lambda = 1.8817e-06; f =        -3068.6713515
+Norm of dx     114.16
+Predicted improvement:       68.503018091
+lambda =          1; f =        -3011.8892437
+lambda =    0.33333; f =        -3062.3873660
+lambda =    0.11111; f =        -3067.9796876
+lambda =   0.037037; f =        -3068.5960086
+lambda =   0.012346; f =        -3068.6632994
+lambda =  0.0041152; f =        -3068.6705339
+lambda =  0.0013717; f =        -3068.6712672
+lambda = 0.00045725; f =        -3068.6713260
+lambda = 0.00015242; f =        -3030.2527459
+lambda = 5.0805e-05; f =        -3060.6287513
+lambda = 1.6935e-05; f =        -3067.4619315
+lambda =  5.645e-06; f =        -3068.5207344
+lambda = 1.8817e-06; f =        -3068.6540787
+lambda = 6.2723e-07; f =        -3068.6694617
+lambda = 2.0908e-07; f =        -3068.6711594
+lambda = 6.9692e-08; f =        -3068.6713364
+lambda = 2.3231e-08; f =        -3068.6713519
+lambda = 7.7435e-09; f =        -3068.6713522
+lambda =  1.497e-08; f =        -3068.6713524
+Norm of dx     11.705
+Predicted improvement:        0.000027713
+lambda =          1; f =        -3068.6713800
+Norm of dx 1.4114e-05
+Done for param e_ups =   0.0046; f = -3068.6714
+Predicted improvement:        0.012295055
+lambda =          1; f =        -3068.6834248
+Norm of dx   0.062636
+Done for param psi_LTV_B =   0.1941; f = -3068.6834
+Predicted improvement:        0.000020611
+lambda =          1; f =        -3068.6834454
+Norm of dx  0.0062731
+Done for param psi_ups =   0.9891; f = -3068.6834
+Predicted improvement:        0.169555083
+lambda =          1; f =        -3068.9062650
+Norm of dx    0.46937
+Done for param psi_ups_B =   0.7091; f = -3068.9063
+Predicted improvement:        0.000035147
+lambda =          1; f =        -3068.9063001
+Norm of dx 0.00027807
+Done for param rho_A =   0.7908; f = -3068.9063
+Predicted improvement:        0.001410358
+lambda =          1; f =        -3068.9077058
+Norm of dx  0.0037489
+Done for param rho_i =   0.3663; f = -3068.9077
+Predicted improvement:        0.000317247
+lambda =          1; f =        -3068.9080231
+Norm of dx 3.6574e-05
+Done for param rho_h =   0.9852; f = -3068.9080
+Predicted improvement:        0.000019739
+lambda =          1; f =        -3068.9080429
+Norm of dx 0.00015528
+Done for param rho_P =   0.8531; f = -3068.9080
+Predicted improvement:        0.000028929
+lambda =          1; f =        -3068.9080718
+Norm of dx 6.6793e-05
+Done for param rho_mk =   0.9389; f = -3068.9081
+Sequence of univariate steps!!
+Actual dxnorm 0.47366
+FVAL          -3068.9081
+Improvement   0.23674
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.7407 s.
+ 
+Iteration 2
+Correct for low angle: 0.000531961
+Predicted improvement:       24.036675789
+lambda =          1; f =        -2983.8124851
+lambda =    0.33333; f =        -3067.8311809
+lambda =    0.11111; f =        -3068.9070101
+lambda =   0.037037; f =        -3068.9079938
+lambda =   0.012346; f =        -3068.9080708
+lambda =  0.0041152; f =        -3017.5020092
+lambda =  0.0013717; f =        -3063.3459044
+lambda = 0.00045725; f =        -3067.6872098
+lambda = 0.00015242; f =        -3068.6749080
+lambda = 5.0805e-05; f =        -3068.8754271
+lambda = 1.6935e-05; f =        -3068.9045507
+lambda =  5.645e-06; f =        -3068.9078429
+lambda = 1.8817e-06; f =        -3068.9081059
+Norm of dx     81.083
+Predicted improvement:        0.071615653
+lambda =          1; f =        -3068.6518079
+lambda =    0.33333; f =        -3068.8803691
+lambda =    0.11111; f =        -3068.9052437
+lambda =   0.037037; f =        -3068.9078338
+lambda =   0.012346; f =        -3068.9080637
+lambda =  0.0041152; f =        -3067.2305019
+lambda =  0.0013717; f =        -3068.8230733
+lambda = 0.00045725; f =        -3068.9012339
+lambda = 0.00015242; f =        -3068.9076873
+lambda = 5.0805e-05; f =        -3068.9081590
+lambda = 9.8216e-05; f =        -3068.9080365
+lambda = 6.6133e-05; f =        -3068.9081378
+lambda = 8.3845e-05; f =        -3068.9080915
+lambda = 7.2718e-05; f =        -3068.9081233
+lambda = 7.9203e-05; f =        -3068.9081059
+lambda = 7.5246e-05; f =        -3068.9081169
+lambda = 7.7596e-05; f =        -3068.9081105
+Norm of dx     1.3856
+Predicted improvement:        0.001010019
+lambda =          1; f =        -3068.9091741
+Norm of dx 8.4625e-05
+Done for param e_i =   0.0259; f = -3068.9092
+Predicted improvement:        0.000074623
+lambda =          1; f =        -3068.9092486
+Norm of dx 4.4759e-05
+Done for param e_h =   0.0514; f = -3068.9092
+Predicted improvement:        0.000055772
+lambda =          1; f =        -3068.9093044
+Norm of dx 2.3398e-05
+Done for param e_P =   0.0301; f = -3068.9093
+Predicted improvement:        0.001389547
+lambda =          1; f =        -3068.9106858
+Norm of dx  0.0016542
+Done for param e_mk =   0.3699; f = -3068.9107
+Predicted improvement:        0.001177147
+lambda =          1; f =        -3068.9118540
+Norm of dx 7.8811e-05
+Done for param e_T =   0.0106; f = -3068.9119
+Predicted improvement:        0.000680835
+lambda =          1; f =        -3068.9125299
+Norm of dx 2.2827e-05
+Done for param e_LTV =   0.0031; f = -3068.9125
+Predicted improvement:        0.000443129
+lambda =          1; f =        -3068.9129746
+Norm of dx  1.427e-05
+Done for param dby_obs =   0.0056; f = -3068.9130
+Predicted improvement:        0.000348756
+lambda =          1; f =        -3068.9133215
+Norm of dx 1.5149e-05
+Done for param cyg_obs =   0.0029; f = -3068.9133
+Predicted improvement:        0.000080979
+lambda =          1; f =        -3068.9134022
+Norm of dx 5.8781e-06
+Done for param qhg_obs =   0.0026; f = -3068.9134
+Predicted improvement:        0.000029390
+lambda =          1; f =        -3068.9134317
+Norm of dx 6.6853e-05
+Done for param rho_R =   0.8864; f = -3068.9134
+Predicted improvement:        0.000083904
+lambda =          1; f =        -3068.9135158
+Norm of dx   0.013899
+Done for param kappa_i =   4.9173; f = -3068.9135
+Predicted improvement:        0.000018521
+lambda =          1; f =        -3068.9135343
+Norm of dx   0.087168
+Done for param kappa_p = 126.2374; f = -3068.9135
+Predicted improvement:        0.000325492
+lambda =          1; f =        -3068.9138595
+Norm of dx 0.00048665
+Done for param gam_G =   0.9016; f = -3068.9139
+Predicted improvement:        0.000013571
+lambda =          1; f =        -3068.9138731
+Norm of dx 0.00021221
+Done for param phi_G =  -0.3133; f = -3068.9139
+Predicted improvement:        0.000180732
+lambda =          1; f =        -3068.9140525
+Norm of dx 0.00092365
+Done for param gam_tau =   0.8231; f = -3068.9141
+Predicted improvement:        0.000106681
+lambda =          1; f =        -3068.9141591
+Norm of dx 0.00070039
+Done for param phi_tau =   0.3638; f = -3068.9142
+Predicted improvement:        0.000317422
+lambda =          1; f =        -3068.9144745
+Norm of dx 0.00038024
+Done for param gam_T =   0.9620; f = -3068.9145
+Predicted improvement:        0.000769252
+lambda =          1; f =        -3068.9152409
+Norm of dx  0.0021943
+Done for param rho_LTV =   0.2197; f = -3068.9152
+Predicted improvement:        0.000021690
+lambda =          1; f =        -3068.9152626
+Norm of dx  0.0023862
+Done for param psi_LTV =  -3.7957; f = -3068.9153
+Predicted improvement:        0.003729286
+lambda =          1; f =        -3068.9189904
+Norm of dx   0.034177
+Done for param psi_LTV_B =   0.2283; f = -3068.9190
+Predicted improvement:        0.000110670
+lambda =          1; f =        -3068.9191016
+Norm of dx  0.0014991
+Done for param rho_ups =   0.8355; f = -3068.9191
+Predicted improvement:        0.027102284
+lambda =          1; f =        -3068.9460888
+Norm of dx    0.22707
+Done for param psi_ups_B =   0.9362; f = -3068.9461
+Predicted improvement:        0.000026753
+lambda =          1; f =        -3068.9461156
+Norm of dx 0.00024265
+Done for param rho_A =   0.7906; f = -3068.9461
+Predicted improvement:        0.000174197
+lambda =          1; f =        -3068.9462896
+Norm of dx  0.0013129
+Done for param rho_i =   0.3676; f = -3068.9463
+Predicted improvement:        0.000015984
+lambda =          1; f =        -3068.9463056
+Norm of dx 8.2238e-06
+Done for param rho_h =   0.9852; f = -3068.9463
+Predicted improvement:        0.000050252
+lambda =          1; f =        -3068.9463558
+Norm of dx 0.00024771
+Done for param rho_P =   0.8528; f = -3068.9464
+Predicted improvement:        0.000454620
+lambda =          1; f =        -3068.9468097
+Norm of dx 0.00026472
+Done for param rho_mk =   0.9392; f = -3068.9468
+Sequence of univariate steps!!
+Actual dxnorm 0.24616
+FVAL          -3068.9468
+Improvement   0.038738
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 5.1674 s.
+ 
+Iteration 3
+Predicted improvement:       38.796012137
+lambda =          1; f =        -3012.4848838
+lambda =    0.33333; f =        -3068.7469055
+lambda =    0.11111; f =        -2869.1581966
+lambda =   0.037037; f =        -2982.7858545
+lambda =   0.012346; f =        -3046.5170640
+lambda =  0.0041152; f =        -3059.6618001
+lambda =  0.0013717; f =        -3062.8306104
+lambda = 0.00045725; f =        -3065.5967105
+lambda = 0.00015242; f =        -3067.6498668
+lambda = 5.0805e-05; f =        -3068.6325069
+lambda = 1.6935e-05; f =        -3068.8965986
+lambda =  5.645e-06; f =        -3068.9406073
+lambda = 1.8817e-06; f =        -3068.9461771
+lambda = 6.2723e-07; f =        -3068.9467699
+lambda = 2.0908e-07; f =        -3068.9468159
+Norm of dx     56.714
+Correct for low angle: 0.000370425
+Predicted improvement:        0.540240292
+lambda =          1; f =        -3068.9466956
+lambda =    0.33333; f =        -3068.9468055
+lambda =    0.11111; f =        -3060.5277203
+lambda =   0.037037; f =        -3068.2742395
+lambda =   0.012346; f =        -3068.8855853
+lambda =  0.0041152; f =        -3068.9431196
+lambda =  0.0013717; f =        -3068.9473982
+Norm of dx     3.7542
+Predicted improvement:        0.000091851
+lambda =          1; f =        -3068.9474902
+Norm of dx 2.5667e-05
+Done for param e_i =   0.0259; f = -3068.9475
+Predicted improvement:        0.000129510
+lambda =          1; f =        -3068.9476195
+Norm of dx 5.8977e-05
+Done for param e_h =   0.0513; f = -3068.9476
+Predicted improvement:        0.000010655
+lambda =          1; f =        -3068.9476302
+Norm of dx 1.0237e-05
+Done for param e_P =   0.0301; f = -3068.9476
+Predicted improvement:        0.000574371
+lambda =          1; f =        -3068.9482023
+Norm of dx  0.0010576
+Done for param e_mk =   0.3688; f = -3068.9482
+Predicted improvement:        0.000779268
+lambda =          1; f =        -3068.9489767
+Norm of dx 6.3507e-05
+Done for param e_T =   0.0105; f = -3068.9490
+Predicted improvement:        0.000014528
+lambda =          1; f =        -3068.9489913
+Norm of dx 3.2799e-06
+Done for param e_LTV =   0.0031; f = -3068.9490
+Predicted improvement:        0.000094458
+lambda =          1; f =        -3068.9490860
+Norm of dx 7.7472e-06
+Done for param cyg_obs =   0.0029; f = -3068.9491
+Predicted improvement:        0.000024442
+lambda =          1; f =        -3068.9491105
+Norm of dx 3.2053e-06
+Done for param qhg_obs =   0.0026; f = -3068.9491
+Predicted improvement:        0.000010157
+lambda =          1; f =        -3068.9491206
+Norm of dx 0.00086013
+Done for param phi_pi =   2.7305; f = -3068.9491
+Predicted improvement:        0.000015684
+lambda =          1; f =        -3068.9491363
+Norm of dx 4.2985e-05
+Done for param phi_y =   0.0197; f = -3068.9491
+Predicted improvement:        0.000018469
+lambda =          1; f =        -3068.9491548
+Norm of dx 7.3739e-05
+Done for param a_hab =   0.8351; f = -3068.9492
+Predicted improvement:        0.000126186
+lambda =          1; f =        -3068.9492814
+Norm of dx   0.017061
+Done for param kappa_i =   4.9343; f = -3068.9493
+Predicted improvement:        0.000151903
+lambda =          1; f =        -3068.9494332
+Norm of dx 0.00033202
+Done for param gam_G =   0.9019; f = -3068.9494
+Predicted improvement:        0.000033065
+lambda =          1; f =        -3068.9494663
+Norm of dx 0.00039046
+Done for param phi_tau =   0.3634; f = -3068.9495
+Predicted improvement:        0.000289459
+lambda =          1; f =        -3068.9497540
+Norm of dx 0.00035838
+Done for param gam_T =   0.9623; f = -3068.9498
+Predicted improvement:        0.000250531
+lambda =          1; f =        -3068.9500041
+Norm of dx  0.0012434
+Done for param rho_LTV =   0.2185; f = -3068.9500
+Predicted improvement:        0.001528179
+lambda =          1; f =        -3068.9515326
+Norm of dx   0.021886
+Done for param psi_LTV_B =   0.2502; f = -3068.9515
+Predicted improvement:        0.000015518
+lambda =          1; f =        -3068.9515481
+Norm of dx  0.0054219
+Done for param psi_ups_B =   0.9415; f = -3068.9515
+Predicted improvement:        0.000041980
+lambda =          1; f =        -3068.9515900
+Norm of dx 0.00064354
+Done for param rho_i =   0.3682; f = -3068.9516
+Predicted improvement:        0.000057431
+lambda =          1; f =        -3068.9516475
+Norm of dx 1.5588e-05
+Done for param rho_h =   0.9852; f = -3068.9516
+Predicted improvement:        0.000589694
+lambda =          1; f =        -3068.9522360
+Norm of dx 0.00030053
+Done for param rho_mk =   0.9395; f = -3068.9522
+Sequence of univariate steps!!
+Actual dxnorm 0.028846
+FVAL          -3068.9522
+Improvement   0.0054263
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.9446 s.
+ 
+Iteration 4
+Correct for low angle: 0.00430791
+Predicted improvement:       20.961874695
+lambda =          1; f =         3615.3714760
+lambda =    0.33333; f =        -2328.7099753
+lambda =    0.11111; f =        -2987.2052471
+lambda =   0.037037; f =        -3059.8887812
+lambda =   0.012346; f =        -3067.9497737
+lambda =  0.0041152; f =        -3068.8423737
+lambda =  0.0013717; f =        -3068.9405295
+lambda = 0.00045725; f =        -3068.9510951
+lambda = 0.00015242; f =        -3068.9521555
+lambda = 5.0805e-05; f =        -3068.9522355
+lambda = 1.6935e-05; f =        -3068.4666342
+lambda =  5.645e-06; f =        -3068.9169987
+lambda = 1.8817e-06; f =        -3068.9488161
+lambda = 6.2723e-07; f =        -3068.9518882
+lambda = 2.0908e-07; f =        -3068.9522037
+lambda = 6.9692e-08; f =        -3068.9522344
+lambda = 2.3231e-08; f =        -3068.9522364
+Norm of dx     130.17
+Correct for low angle: 0.00188127
+Predicted improvement:        0.017238524
+lambda =          1; f =        -3067.6999859
+lambda =    0.33333; f =        -3068.8447516
+lambda =    0.11111; f =        -3068.9435196
+lambda =   0.037037; f =        -3068.9521421
+lambda =   0.012346; f =        -3068.9525105
+Norm of dx    0.20756
+Predicted improvement:        0.000020839
+lambda =          1; f =        -3068.9525313
+Norm of dx 4.9986e-06
+Done for param e_A =   0.0098; f = -3068.9525
+Predicted improvement:        0.000014933
+lambda =          1; f =        -3068.9525463
+Norm of dx 1.0364e-05
+Done for param e_i =   0.0259; f = -3068.9525
+Predicted improvement:        0.000078691
+lambda =          1; f =        -3068.9526249
+Norm of dx 4.5902e-05
+Done for param e_h =   0.0513; f = -3068.9526
+Predicted improvement:        0.000242932
+lambda =          1; f =        -3068.9528672
+Norm of dx 0.00068545
+Done for param e_mk =   0.3681; f = -3068.9529
+Predicted improvement:        0.000026693
+lambda =          1; f =        -3068.9528939
+Norm of dx  3.103e-06
+Done for param e_G =   0.0060; f = -3068.9529
+Predicted improvement:        0.000120069
+lambda =          1; f =        -3068.9530136
+Norm of dx 2.4743e-05
+Done for param e_T =   0.0105; f = -3068.9530
+Predicted improvement:        0.000056017
+lambda =          1; f =        -3068.9530697
+Norm of dx 5.1012e-06
+Done for param dby_obs =   0.0057; f = -3068.9531
+Predicted improvement:        0.000022356
+lambda =          1; f =        -3068.9530921
+Norm of dx 3.7652e-06
+Done for param cyg_obs =   0.0029; f = -3068.9531
+Predicted improvement:        0.000091115
+lambda =          1; f =        -3068.9531836
+Norm of dx   0.014535
+Done for param kappa_i =   4.9513; f = -3068.9532
+Predicted improvement:        0.000037524
+lambda =          1; f =        -3068.9532211
+Norm of dx 0.00016491
+Done for param gam_G =   0.9021; f = -3068.9532
+Predicted improvement:        0.000010645
+lambda =          1; f =        -3068.9532317
+Norm of dx 0.00022166
+Done for param gam_tau =   0.8228; f = -3068.9532
+Predicted improvement:        0.000010954
+lambda =          1; f =        -3068.9532427
+Norm of dx 0.00022473
+Done for param phi_tau =   0.3637; f = -3068.9532
+Predicted improvement:        0.000041132
+lambda =          1; f =        -3068.9532838
+Norm of dx 0.00013384
+Done for param gam_T =   0.9625; f = -3068.9533
+Predicted improvement:        0.000088262
+lambda =          1; f =        -3068.9533719
+Norm of dx 0.00073518
+Done for param rho_LTV =   0.2177; f = -3068.9534
+Predicted improvement:        0.000685570
+lambda =          1; f =        -3068.9540577
+Norm of dx   0.014671
+Done for param psi_LTV_B =   0.2652; f = -3068.9541
+Predicted improvement:        0.000080759
+lambda =          1; f =        -3068.9541384
+Norm of dx 1.8474e-05
+Done for param rho_h =   0.9852; f = -3068.9541
+Predicted improvement:        0.000019281
+lambda =          1; f =        -3068.9541577
+Norm of dx 0.00015375
+Done for param rho_P =   0.8527; f = -3068.9542
+Predicted improvement:        0.000217877
+lambda =          1; f =        -3068.9543753
+Norm of dx 0.00018208
+Done for param rho_mk =   0.9397; f = -3068.9544
+Sequence of univariate steps!!
+Actual dxnorm 0.022667
+FVAL          -3068.9544
+Improvement   0.0021394
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.7382 s.
+ 
+Iteration 5
+Correct for low angle: 0.00106205
+Predicted improvement:        5.604379803
+lambda =          1; f =        -3068.9489616
+lambda =    0.33333; f =        -3068.9538877
+lambda =    0.11111; f =        -3068.9543444
+lambda =   0.037037; f =        -3068.9543751
+lambda =   0.012346; f =        -3001.6221713
+lambda =  0.0041152; f =        -3047.4492060
+lambda =  0.0013717; f =        -3061.7795309
+lambda = 0.00045725; f =        -3066.3159794
+lambda = 0.00015242; f =        -3068.1750978
+lambda = 5.0805e-05; f =        -3068.8019065
+lambda = 1.6935e-05; f =        -3068.9327436
+lambda =  5.645e-06; f =        -3068.9517768
+lambda = 1.8817e-06; f =        -3068.9540907
+lambda = 6.2723e-07; f =        -3068.9543479
+lambda = 2.0908e-07; f =        -3068.9543738
+lambda = 6.9692e-08; f =        -3068.9543757
+Norm of dx      39.57
+Correct for low angle: 0.00378339
+Predicted improvement:        0.004819516
+lambda =          1; f =        -3068.9200730
+lambda =    0.33333; f =        -3068.9526945
+lambda =    0.11111; f =        -3068.9549022
+Norm of dx    0.10489
+Predicted improvement:        0.000025992
+lambda =          1; f =        -3068.9549282
+Norm of dx 5.5695e-06
+Done for param e_A =   0.0098; f = -3068.9549
+Predicted improvement:        0.000068124
+lambda =          1; f =        -3068.9549963
+Norm of dx 4.2565e-05
+Done for param e_h =   0.0511; f = -3068.9550
+Predicted improvement:        0.000027439
+lambda =          1; f =        -3068.9550237
+Norm of dx 1.6447e-05
+Done for param e_P =   0.0301; f = -3068.9550
+Predicted improvement:        0.000205472
+lambda =          1; f =        -3068.9552287
+Norm of dx 0.00062972
+Done for param e_mk =   0.3678; f = -3068.9552
+Predicted improvement:        0.000029117
+lambda =          1; f =        -3068.9552578
+Norm of dx 3.2498e-06
+Done for param e_G =   0.0060; f = -3068.9553
+Predicted improvement:        0.000028493
+lambda =          1; f =        -3068.9552863
+Norm of dx 4.5908e-06
+Done for param e_LTV =   0.0031; f = -3068.9553
+Predicted improvement:        0.000041676
+lambda =          1; f =        -3068.9553279
+Norm of dx 4.4171e-06
+Done for param dby_obs =   0.0057; f = -3068.9553
+Predicted improvement:        0.000060390
+lambda =          1; f =        -3068.9553884
+Norm of dx 6.1687e-06
+Done for param cyg_obs =   0.0029; f = -3068.9554
+Predicted improvement:        0.000031999
+lambda =          1; f =        -3068.9554205
+Norm of dx 9.7103e-05
+Done for param a_hab =   0.8350; f = -3068.9554
+Predicted improvement:        0.000040865
+lambda =          1; f =        -3068.9554614
+Norm of dx  0.0097864
+Done for param kappa_i =   4.9727; f = -3068.9555
+Predicted improvement:        0.000013543
+lambda =          1; f =        -3068.9554750
+Norm of dx 9.9024e-05
+Done for param gam_G =   0.9022; f = -3068.9555
+Predicted improvement:        0.000017877
+lambda =          1; f =        -3068.9554928
+Norm of dx 0.00032993
+Done for param rho_LTV =   0.2173; f = -3068.9555
+Predicted improvement:        0.000013684
+lambda =          1; f =        -3068.9555065
+Norm of dx  0.0018945
+Done for param psi_LTV =  -3.7938; f = -3068.9555
+Predicted improvement:        0.000261932
+lambda =          1; f =        -3068.9557684
+Norm of dx  0.0090733
+Done for param psi_LTV_B =   0.2730; f = -3068.9558
+Predicted improvement:        0.000070375
+lambda =          1; f =        -3068.9558388
+Norm of dx 1.7209e-05
+Done for param rho_h =   0.9853; f = -3068.9558
+Predicted improvement:        0.000107650
+lambda =          1; f =        -3068.9559464
+Norm of dx 0.00012776
+Done for param rho_mk =   0.9398; f = -3068.9559
+Sequence of univariate steps!!
+Actual dxnorm 0.022847
+FVAL          -3068.9559
+Improvement   0.0015711
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.4946 s.
+ 
+Iteration 6
+Correct for low angle: 0.00486355
+Predicted improvement:       15.603343670
+lambda =          1; f =         2969.4512509
+lambda =    0.33333; f =        -2400.2460137
+lambda =    0.11111; f =        -2995.0782714
+lambda =   0.037037; f =        -3060.7628927
+lambda =   0.012346; f =        -3068.0499690
+lambda =  0.0041152; f =        -3068.8567292
+lambda =  0.0013717; f =        -3068.9453976
+lambda = 0.00045725; f =        -3068.9549258
+lambda = 0.00015242; f =        -3068.9558765
+lambda = 5.0805e-05; f =        -3068.9559461
+lambda = 1.6935e-05; f =        -3068.5319886
+lambda =  5.645e-06; f =        -3068.9243477
+lambda = 1.8817e-06; f =        -3068.9528517
+lambda = 6.2723e-07; f =        -3068.9556282
+lambda = 2.0908e-07; f =        -3068.9559159
+lambda = 6.9692e-08; f =        -3068.9559445
+lambda = 2.3231e-08; f =        -3068.9559467
+Norm of dx     124.48
+Predicted improvement:        0.002944584
+lambda =          1; f =        -3068.2205069
+lambda =    0.33333; f =        -3068.8775714
+lambda =    0.11111; f =        -3068.9476600
+lambda =   0.037037; f =        -3068.9551698
+lambda =   0.012346; f =        -3068.9559087
+lambda =  0.0041152; f =        -3068.9559586
+Norm of dx   0.063941
+Predicted improvement:        0.000062241
+lambda =          1; f =        -3068.9560208
+Norm of dx 4.0649e-05
+Done for param e_h =   0.0511; f = -3068.9560
+Predicted improvement:        0.000019237
+lambda =          1; f =        -3068.9560400
+Norm of dx 1.3761e-05
+Done for param e_P =   0.0301; f = -3068.9560
+Predicted improvement:        0.000051771
+lambda =          1; f =        -3068.9560917
+Norm of dx 0.00031535
+Done for param e_mk =   0.3675; f = -3068.9561
+Predicted improvement:        0.000019408
+lambda =          1; f =        -3068.9561111
+Norm of dx 9.9058e-06
+Done for param e_T =   0.0104; f = -3068.9561
+Predicted improvement:        0.000027292
+lambda =          1; f =        -3068.9561383
+Norm of dx 4.1649e-06
+Done for param cyg_obs =   0.0029; f = -3068.9561
+Predicted improvement:        0.000015042
+lambda =          1; f =        -3068.9561534
+Norm of dx  0.0010465
+Done for param phi_pi =   2.7315; f = -3068.9562
+Predicted improvement:        0.000027837
+lambda =          1; f =        -3068.9561812
+Norm of dx 9.0627e-05
+Done for param a_hab =   0.8349; f = -3068.9562
+Predicted improvement:        0.000035587
+lambda =          1; f =        -3068.9562169
+Norm of dx  0.0091477
+Done for param kappa_i =   4.9821; f = -3068.9562
+Predicted improvement:        0.000012550
+lambda =          1; f =        -3068.9562294
+Norm of dx 0.00024062
+Done for param phi_tau =   0.3639; f = -3068.9562
+Predicted improvement:        0.000014346
+lambda =          1; f =        -3068.9562438
+Norm of dx  7.863e-05
+Done for param gam_T =   0.9626; f = -3068.9562
+Predicted improvement:        0.000017278
+lambda =          1; f =        -3068.9562611
+Norm of dx 0.00032398
+Done for param rho_LTV =   0.2169; f = -3068.9563
+Predicted improvement:        0.000091516
+lambda =          1; f =        -3068.9563526
+Norm of dx   0.005364
+Done for param psi_LTV_B =   0.2784; f = -3068.9564
+Predicted improvement:        0.000058121
+lambda =          1; f =        -3068.9564107
+Norm of dx 1.5632e-05
+Done for param rho_h =   0.9853; f = -3068.9564
+Predicted improvement:        0.000052517
+lambda =          1; f =        -3068.9564632
+Norm of dx 8.9102e-05
+Done for param rho_mk =   0.9399; f = -3068.9565
+Sequence of univariate steps!!
+Actual dxnorm 0.010878
+FVAL          -3068.9565
+Improvement   0.0005168
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.5709 s.
+ 
+Iteration 7
+Correct for low angle: 0.00116837
+Predicted improvement:        7.577114409
+lambda =          1; f =        -3068.9473872
+lambda =    0.33333; f =        -3068.9562614
+lambda =    0.11111; f =        -3068.9564541
+lambda =   0.037037; f =        -2829.8822500
+lambda =   0.012346; f =        -2985.6130765
+lambda =  0.0041152; f =        -3041.5285325
+lambda =  0.0013717; f =        -3060.1075659
+lambda = 0.00045725; f =        -3065.7643547
+lambda = 0.00015242; f =        -3067.9639358
+lambda = 5.0805e-05; f =        -3068.7488188
+lambda = 1.6935e-05; f =        -3068.9257560
+lambda =  5.645e-06; f =        -3068.9527050
+lambda = 1.8817e-06; f =        -3068.9560475
+lambda = 6.2723e-07; f =        -3068.9564226
+lambda = 2.0908e-07; f =        -3068.9564607
+lambda = 6.9692e-08; f =        -3068.9564636
+Norm of dx     47.272
+Predicted improvement:        0.001420306
+lambda =          1; f =        -3068.9552252
+lambda =    0.33333; f =        -3068.9569585
+Norm of dx   0.040503
+Predicted improvement:        0.000027327
+lambda =          1; f =        -3068.9569858
+Norm of dx 5.7213e-06
+Done for param e_A =   0.0098; f = -3068.9570
+Predicted improvement:        0.000024689
+lambda =          1; f =        -3068.9570105
+Norm of dx 1.3341e-05
+Done for param e_i =   0.0259; f = -3068.9570
+Predicted improvement:        0.000015676
+lambda =          1; f =        -3068.9570261
+Norm of dx   2.03e-05
+Done for param e_h =   0.0509; f = -3068.9570
+Predicted improvement:        0.000159403
+lambda =          1; f =        -3068.9571852
+Norm of dx 0.00055362
+Done for param e_mk =   0.3672; f = -3068.9572
+Predicted improvement:        0.000064041
+lambda =          1; f =        -3068.9572492
+Norm of dx 1.8007e-05
+Done for param e_T =   0.0104; f = -3068.9572
+Predicted improvement:        0.000018955
+lambda =          1; f =        -3068.9572681
+Norm of dx 2.9726e-06
+Done for param dby_obs =   0.0057; f = -3068.9573
+Predicted improvement:        0.000014022
+lambda =          1; f =        -3068.9572821
+Norm of dx  0.0010109
+Done for param phi_pi =   2.7322; f = -3068.9573
+Predicted improvement:        0.000049576
+lambda =          1; f =        -3068.9573317
+Norm of dx 7.6652e-05
+Done for param phi_y =   0.0198; f = -3068.9573
+Predicted improvement:        0.000022500
+lambda =          1; f =        -3068.9573543
+Norm of dx  0.0073062
+Done for param kappa_i =   5.0028; f = -3068.9574
+Predicted improvement:        0.000029099
+lambda =          1; f =        -3068.9573834
+Norm of dx 0.00014506
+Done for param gam_G =   0.9023; f = -3068.9574
+Predicted improvement:        0.000045242
+lambda =          1; f =        -3068.9574286
+Norm of dx  0.0037733
+Done for param psi_LTV_B =   0.2814; f = -3068.9574
+Predicted improvement:        0.000011260
+lambda =          1; f =        -3068.9574399
+Norm of dx 0.00015702
+Done for param rho_A =   0.7904; f = -3068.9574
+Predicted improvement:        0.000028161
+lambda =          1; f =        -3068.9574680
+Norm of dx  1.085e-05
+Done for param rho_h =   0.9854; f = -3068.9575
+Predicted improvement:        0.000015524
+lambda =          1; f =        -3068.9574836
+Norm of dx 0.00013816
+Done for param rho_P =   0.8528; f = -3068.9575
+Predicted improvement:        0.000013513
+lambda =          1; f =        -3068.9574971
+Norm of dx 4.5123e-05
+Done for param rho_mk =   0.9399; f = -3068.9575
+Sequence of univariate steps!!
+Actual dxnorm 0.021009
+FVAL          -3068.9575
+Improvement   0.0010339
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.7432 s.
+ 
+Iteration 8
+Correct for low angle: 0.00379336
+Predicted improvement:       25.122380507
+lambda =          1; f =         3543.3619500
+lambda =    0.33333; f =        -2336.7560595
+lambda =    0.11111; f =        -2988.1173822
+lambda =   0.037037; f =        -3059.9954587
+lambda =   0.012346; f =        -3067.9662777
+lambda =  0.0041152; f =        -3068.8488755
+lambda =  0.0013717; f =        -3068.9459256
+lambda = 0.00045725; f =        -3068.9563702
+lambda = 0.00015242; f =        -3068.9574178
+lambda = 5.0805e-05; f =        -3068.9574966
+lambda = 1.6935e-05; f =        -3068.4789873
+lambda =  5.645e-06; f =        -3068.9226902
+lambda = 1.8817e-06; f =        -3068.9541276
+lambda = 6.2723e-07; f =        -3068.9571581
+lambda = 2.0908e-07; f =        -3068.9574670
+lambda = 6.9692e-08; f =        -3068.9574961
+lambda = 2.3231e-08; f =        -3068.9574977
+Norm of dx     131.68
+Predicted improvement:        0.000384547
+lambda =          1; f =        -3068.9572738
+lambda =    0.33333; f =        -3068.9576436
+Norm of dx   0.035978
+Predicted improvement:        0.000016450
+lambda =          1; f =        -3068.9576601
+Norm of dx 0.00017746
+Done for param e_mk =   0.3672; f = -3068.9577
+Predicted improvement:        0.000019404
+lambda =          1; f =        -3068.9576795
+Norm of dx  4.698e-07
+Done for param e_m =   0.0011; f = -3068.9577
+Predicted improvement:        0.000035714
+lambda =          1; f =        -3068.9577152
+Norm of dx  7.387e-05
+Done for param rho_R =   0.8865; f = -3068.9577
+Predicted improvement:        0.000011031
+lambda =          1; f =        -3068.9577262
+Norm of dx 0.00022744
+Done for param gam_tau =   0.8219; f = -3068.9577
+Predicted improvement:        0.000012581
+lambda =          1; f =        -3068.9577388
+Norm of dx 7.3535e-05
+Done for param gam_T =   0.9627; f = -3068.9577
+Predicted improvement:        0.000016898
+lambda =          1; f =        -3068.9577557
+Norm of dx   0.002307
+Done for param psi_LTV_B =   0.2825; f = -3068.9578
+Predicted improvement:        0.000010521
+lambda =          1; f =        -3068.9577663
+Norm of dx  0.0044643
+Done for param psi_ups_B =   0.9467; f = -3068.9578
+Sequence of univariate steps!!
+Actual dxnorm 0.01279
+FVAL          -3068.9578
+Improvement   0.0002692
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.1097 s.
+ 
+Iteration 9
+Correct for low angle: 0.000815367
+Predicted improvement:        3.234514036
+lambda =          1; f =        -3068.9459280
+lambda =    0.33333; f =        -3068.9565329
+lambda =    0.11111; f =        -3068.9576495
+lambda =   0.037037; f =        -3068.9577569
+lambda =   0.012346; f =        -3068.9577660
+lambda =  0.0041152; f =        -3025.1835387
+lambda =  0.0013717; f =        -3062.8903483
+lambda = 0.00045725; f =        -3067.1455908
+lambda = 0.00015242; f =        -3068.5101448
+lambda = 5.0805e-05; f =        -3068.8821550
+lambda = 1.6935e-05; f =        -3068.9478497
+lambda =  5.645e-06; f =        -3068.9566169
+lambda = 1.8817e-06; f =        -3068.9576437
+lambda = 6.2723e-07; f =        -3068.9577552
+lambda = 2.0908e-07; f =        -3068.9577659
+lambda = 6.9692e-08; f =        -3068.9577665
+Norm of dx     26.358
+Correct for low angle: 0.000649823
+Predicted improvement:        0.000113247
+lambda =          1; f =        -3068.9560301
+lambda =    0.33333; f =        -3068.9576236
+lambda =    0.11111; f =        -3068.9577670
+lambda =   0.037037; f =        -3068.9577720
+Norm of dx 0.00098303
+Predicted improvement:        0.000011553
+lambda =          1; f =        -3068.9577836
+Norm of dx 2.9141e-06
+Done for param e_LTV =   0.0031; f = -3068.9578
+Predicted improvement:        0.000014795
+lambda =          1; f =        -3068.9577984
+Norm of dx    0.00197
+Done for param psi_LTV =  -3.7917; f = -3068.9578
+Sequence of univariate steps!!
+Actual dxnorm 0.0019704
+FVAL          -3068.9578
+Improvement   3.2108e-05
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.3744 s.
+ 
+Iteration 10
+Predicted improvement:        8.077660613
+lambda =          1; f =          746.5896158
+lambda =    0.33333; f =        -2646.4571265
+lambda =    0.11111; f =        -3022.1898215
+lambda =   0.037037; f =        -3063.7717840
+lambda =   0.012346; f =        -3068.3850433
+lambda =  0.0041152; f =        -3068.8953082
+lambda =  0.0013717; f =        -3068.9512311
+lambda = 0.00045725; f =        -3068.9571871
+lambda = 0.00015242; f =        -3068.9577629
+lambda = 5.0805e-05; f =        -3059.3248355
+lambda = 1.6935e-05; f =        -3068.7222242
+lambda =  5.645e-06; f =        -3068.9384549
+lambda = 1.8817e-06; f =        -3068.9558527
+lambda = 6.2723e-07; f =        -3068.9575953
+lambda = 2.0908e-07; f =        -3068.9577783
+lambda = 6.9692e-08; f =        -3068.9577969
+lambda = 2.3231e-08; f =        -3068.9577985
+lambda = 7.7435e-09; f =        -3068.9577985
+lambda =  1.497e-08; f =        -3068.9577985
+Norm of dx     98.282
+Correct for low angle: 0.00395735
+Predicted improvement:        0.000000734
+lambda =          1; f =        -3068.9577989
+lambda =    0.33333; f =        -3068.9577989
+lambda =    0.64439; f =        -3068.9577990
+Norm of dx 0.00017866
+Predicted improvement:        0.000010312
+lambda =          1; f =        -3068.9578093
+Norm of dx 2.5555e-06
+Done for param cyg_obs =   0.0029; f = -3068.9578
+Sequence of univariate steps!!
+Actual dxnorm 0.00011516
+FVAL          -3068.9578
+Improvement   1.0937e-05
+Ftol          1e-05
+Htol          1e-05
+Elapsed time for iteration 4.242 s.
+ 
+Iteration 11
+Correct for low angle: 0.000866165
+Predicted improvement:        0.146988477
+lambda =          1; f =        -3068.9575720
+lambda =    0.33333; f =        -3068.9577954
+lambda =    0.11111; f =        -3068.9578092
+lambda =   0.037037; f =        -3041.7970916
+lambda =   0.012346; f =        -3066.1032009
+lambda =  0.0041152; f =        -3068.5092571
+lambda =  0.0013717; f =        -3068.8949321
+lambda = 0.00045725; f =        -3068.9501598
+lambda = 0.00015242; f =        -3068.9569563
+lambda = 5.0805e-05; f =        -3068.9577231
+lambda = 1.6935e-05; f =        -3068.9578030
+lambda =  5.645e-06; f =        -3068.9578097
+lambda = 1.8817e-06; f =        -3068.9578097
+lambda = 3.6376e-06; f =        -3068.9578098
+Norm of dx     3.1062
+Predicted improvement:        0.000000000
+lambda =          1; f =        -3068.9578098
+lambda =    0.33333; f =        -3068.9578098
+lambda =    0.11111; f =        -3068.9578098
+lambda =   0.037037; f =        -3068.9578098
+lambda =   0.012346; f =        -3068.9578098
+Norm of dx 4.1056e-09
+Sequence of univariate steps!!
+Try diagonal Hessian
+Correct for low angle: 0.00326121
+Predicted improvement:        0.003629236
+lambda =          1; f =        -3064.4943315
+lambda =    0.33333; f =        -3068.3810549
+lambda =    0.11111; f =        -3068.8756529
+lambda =   0.037037; f =        -3068.9476265
+lambda =   0.012346; f =        -3068.9566544
+lambda =  0.0041152; f =        -3068.9576884
+lambda =  0.0013717; f =        -3068.9577993
+lambda = 0.00045725; f =        -3068.9578097
+lambda = 0.00015242; f =        -3068.9578102
+lambda = 5.0805e-05; f =        -3068.9578100
+Norm of dx   0.076693
+Try gradient direction
+Predicted improvement:        0.017915032
+lambda =          1; f =        -3068.9578088
+lambda =    0.33333; f =        -3012.0796403
+lambda =    0.11111; f =        -3065.9132747
+lambda =   0.037037; f =        -3068.6768305
+lambda =   0.012346; f =        -3068.9284989
+lambda =  0.0041152; f =        -3068.9546748
+lambda =  0.0013717; f =        -3068.9574844
+lambda = 0.00045725; f =        -3068.9577809
+lambda = 0.00015242; f =        -3068.9578092
+lambda = 5.0805e-05; f =        -3068.9578108
+Norm of dx  0.0018929
+No further improvement is possible!
+Actual dxnorm 2.158e-05
+FVAL          -3068.9578
+Improvement   1.4993e-06
+Ftol          1e-05
+Htol          1e-05
+Gradient norm  18.9288
+Minimum Hessian eigenvalue 0.00030985
+Maximum Hessian eigenvalue 189765770.1376
+Estimation successful.
+
+Final value of minus the log posterior (or likelihood):-3068.957811 
+
+RESULTS FROM POSTERIOR ESTIMATION
+parameters
+          prior mean     mode    s.d.  prior pstdev
+
+rho_R         0.7500   0.8865  0.0120   beta 0.1000 
+phi_pi        1.8000   2.7327  0.2288   gamm 0.2500 
+phi_y         0.1250   0.0198  0.0085   gamm 0.0500 
+a_hab         0.7000   0.8344  0.0351   beta 0.1000 
+kappa_i       5.0000   5.0147  1.8635   gamm 2.0000 
+kappa_p      30.0000 126.2323 17.4670   gamm 10.0000 
+gam_G         0.7000   0.9023  0.0199   beta 0.1000 
+phi_G        -0.2000  -0.3133  0.0438   norm 0.1000 
+gam_tau       0.7000   0.8219  0.0582   beta 0.1000 
+phi_tau       0.1000   0.3638  0.0562   norm 0.1000 
+gam_T         0.7000   0.9627  0.0170   beta 0.1000 
+rho_LTV       0.8000   0.2166  0.0605   beta 0.1000 
+psi_LTV      -1.0000  -3.7916  0.4224   norm 1.0000 
+psi_LTV_B     0.0000   0.2825  0.6266   norm 1.0000 
+rho_ups       0.8000   0.8350  0.1006   beta 0.1000 
+psi_ups       1.0000   0.9890  1.0018   norm 1.0000 
+psi_ups_B     0.0000   0.9466  0.9903   norm 1.0000 
+rho_A         0.8000   0.7905  0.0499   beta 0.1000 
+rho_i         0.5000   0.3682  0.1062   beta 0.2000 
+rho_h         0.8000   0.9854  0.0046   beta 0.1000 
+rho_P         0.5000   0.8528  0.0357   beta 0.2000 
+rho_mk        0.8000   0.9399  0.0128   beta 0.1000 
+
+standard deviation of shocks
+          prior mean     mode    s.d.  prior pstdev
+
+e_A           0.0100   0.0098  0.0013   invg    Inf 
+e_i           0.0100   0.0259  0.0028   invg    Inf 
+e_h           0.0100   0.0507  0.0112   invg    Inf 
+e_P           0.0100   0.0300  0.0060   invg    Inf 
+e_mk          0.0500   0.3672  0.0416   invg    Inf 
+e_m           0.0025   0.0011  0.0001   invg    Inf 
+e_G           0.0100   0.0060  0.0004   invg    Inf 
+e_tau         0.0050   0.0023  0.0009   invg    Inf 
+e_T           0.0050   0.0104  0.0018   invg    Inf 
+e_LTV         0.0100   0.0030  0.0006   invg    Inf 
+e_ups         0.0100   0.0046  0.0019   invg    Inf 
+
+standard deviation of measurement errors
+          prior mean     mode    s.d.  prior pstdev
+
+dby_obs       0.0030   0.0057  0.0005   invg    Inf 
+cyg_obs       0.0100   0.0029  0.0006   invg    Inf 
+qhg_obs       0.0100   0.0026  0.0005   invg    Inf 
+
+
+Log data density [Laplace approximation] is 2952.444874.
+
+Total computing time : 0h01m25s
+Note: warning(s) encountered in MATLAB/Octave code
